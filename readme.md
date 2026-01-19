@@ -17,7 +17,7 @@
 # Teknologi : 
 - Backend : Menggunakan Python (Flask)
 - Frontend : Menggunakan Javascript (React JS) dan CSS
-- Deployment : Menggunakan Vercel
+- Deployment : Menggunakan Vercel Dan Railway
 
 # Dataset : 
 - https://www.kaggle.com/datasets/mostafaabla/garbage-classification/data
